@@ -181,6 +181,8 @@ input.name-input:focus{border-color:var(--ink);outline:none}
 .id-row.sel .id-fill,.id-row.sel .id-thumb{background:var(--hl)}
 .id-explain{padding:22px 28px 26px;border-top:1px solid var(--line)}
 .id-explain h4{font-size:16px;font-weight:800;color:var(--hl);margin-bottom:8px}
+.id-foot{margin-top:14px;font-size:13px!important;color:var(--t2)!important;display:flex;align-items:center;gap:8px}
+.id-foot::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--t2)}
 .id-explain p{font-size:15px;color:#E4E3EE;line-height:1.7;word-break:keep-all}
 @media(max-width:760px){
   .id-card{width:calc(100vw - 32px)}
@@ -524,6 +526,7 @@ footer{position:relative}
       <div class="id-explain">
         <h4 id="idExplainTitle"></h4>
         <p id="idExplainText"></p>
+        <p class="id-foot" id="idFoot"></p>
       </div>
     </div>
     <div class="persona-grid" id="personaGrid"></div>
@@ -852,7 +855,7 @@ STR.ko = {
   personaSelfLabel:'내가 보는 나',
   idLeanMost:n=>`${n} 쪽으로 가장 기울었어요.`,
   idNearMid:n=>`${n}은 중간에 가까워요.`,
-  idPrefTitle:'네 가지 선호 지표', idMapTitle:'나의 8각형 맵', idMapHint:'중심에 가까울수록 두 쪽의 차이가 작아요.',
+  idFoot:'PRISM 자기평가 기준', idPrefTitle:'네 가지 선호 지표', idMapTitle:'나의 8각형 맵', idMapHint:'중심에 가까울수록 두 쪽의 차이가 작아요.',
   personaCoreIdentity:'Core Identity',
   personaRelLabel:(name)=>`${name}의 시선`,
   personaRelSub:(n)=>`${n}명 응답`,
@@ -914,7 +917,7 @@ STR.en = {
   personaSelfLabel:'How I see myself',
   idLeanMost:n=>`You lean most toward ${n}.`,
   idNearMid:n=>`${n} sit near the middle.`,
-  idPrefTitle:'Four preferences', idMapTitle:'My octagon map', idMapHint:'The closer to the center, the smaller the gap between the two sides.',
+  idFoot:'Based on PRISM self-assessment', idPrefTitle:'Four preferences', idMapTitle:'My octagon map', idMapHint:'The closer to the center, the smaller the gap between the two sides.',
   personaCoreIdentity:'Core Identity',
   personaRelLabel:(name)=>`${name}'s view`,
   personaRelSub:(n)=>`${n} response${n===1?'':'s'}`,
@@ -1421,7 +1424,7 @@ function renderIdCard(){
   const sc=S.self,t=typeFrom(sc);
   const abs=a=>Math.abs(sc[a]);
   const top=AXES.reduce((m,a)=>abs(a)>abs(m)?a:m,AXES[0]);
-  if(!idSel)idSel=top;
+  if(!idSel)idSel='JP';
   const side=a=>AXIS_INFO[a].names[sc[a]>=0?0:1];
   const mids=AXES.filter(a=>a!==top&&abs(a)<15).map(a=>{
     const [x,y]=AXIS_INFO[a].names;
@@ -1446,6 +1449,7 @@ function renderIdCard(){
   const info=AXIS_INFO[idSel];
   $('idExplainTitle').textContent=info.L+' · '+info.R;
   $('idExplainText').textContent=info.explain;
+  $('idFoot').textContent=T.idFoot;
   drawRadar('radarMap',idDatasets,{hl:idSel,letters:true});
 }
 function renderMap(){
