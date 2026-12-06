@@ -131,7 +131,6 @@ input.name-input:focus{border-color:var(--ink);outline:none}
 .rel-card .rel-hint{display:block;font-size:13px;opacity:.6;font-weight:500;margin-top:2px}
 
 /* ── identity map ── */
-.map-screen{padding:60px 0 96px}
 .persona-grid{display:flex;flex-direction:column;gap:12px;margin-top:32px}
 .persona-card{border-radius:18px;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--soft)}
 .persona-card.highlight{background:var(--ink);color:var(--paper)}
@@ -150,6 +149,73 @@ input.name-input:focus{border-color:var(--ink);outline:none}
 .insight-block{margin-top:16px;padding:22px;background:var(--soft);border-radius:16px;font-size:16px;color:var(--t2);line-height:1.85;word-break:keep-all}
 .insight-block strong{color:var(--ink);font-weight:700}
 .section-title{font-size:20px;font-weight:800;margin-top:56px;margin-bottom:6px;letter-spacing:-0.02em}
+
+/* ── identity map ── */
+.map-wrap{max-width:1040px;margin:0 auto;padding:60px 22px 96px}
+.m-type{font-family:Inter;font-size:clamp(56px,14vw,88px);font-weight:600;letter-spacing:.1em;line-height:1;color:var(--accent)}
+.m-lead{margin-top:16px;max-width:620px;font-size:clamp(16px,2.4vw,19px);line-height:1.7;color:var(--t2);word-break:keep-all}
+.m-chips{display:flex;gap:8px;margin-top:32px;padding-bottom:4px;overflow-x:auto;scrollbar-width:none;scroll-margin-top:80px}
+.m-chips::-webkit-scrollbar{display:none}
+.m-chip{flex:none;font:inherit;font-size:14px;font-weight:700;padding:9px 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);color:var(--t2);cursor:pointer;transition:border-color .15s,background .15s,color .15s}
+.m-chip:hover{border-color:var(--ink);color:var(--ink)}
+.m-chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.m-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;margin-top:24px;align-items:start}
+.m-mapcol{background:var(--soft);border:1px solid var(--line);border-radius:24px;padding:24px 16px 20px;text-align:center}
+.m-mapcol>svg{display:block;margin:0 auto;width:100%;max-width:480px;height:auto;overflow:visible}
+.m-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:16px}
+.m-leg{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--t2)}
+.m-side{display:flex;flex-direction:column;gap:16px}
+.m-read{background:var(--soft);border-radius:16px;padding:20px 22px;font-size:16px;line-height:1.75;color:var(--t2);word-break:keep-all}
+.m-read p+p{margin-top:8px}
+.m-read-h{font-size:17px;font-weight:800;color:var(--ink)}
+.m-read-row{display:flex;align-items:center;gap:8px;font-size:15px}
+.m-read-main{font-weight:700;color:var(--ink)}
+.m-read-hint{font-size:13px;color:var(--t3)}
+.m-bars{display:flex;flex-direction:column;gap:8px}
+.m-row{display:block;width:100%;font:inherit;color:var(--ink);text-align:left;background:none;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px 16px;cursor:pointer;transition:border-color .15s,background .15s}
+.m-row:hover{border-color:var(--t3)}
+.m-row.sel{border-color:var(--accent);background:var(--accent-dim)}
+.m-row .track{display:block;background:var(--soft)}
+.m-row.sel .track{background:var(--paper)}
+.m-mk{position:absolute;top:50%;transform:translate(-50%,-50%);display:block;line-height:0;z-index:2}
+
+.m-sec{margin-top:56px}
+.m-h{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-bottom:16px;font-size:20px;font-weight:800;letter-spacing:-.02em;word-break:keep-all}
+.m-h2{margin-bottom:8px;font-size:22px;font-weight:800;letter-spacing:-.025em;word-break:keep-all}
+.m-h3{margin-bottom:8px;font-size:17px;font-weight:800;word-break:keep-all}
+.m-badge{font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--accent);background:var(--accent-dim);padding:4px 12px;border-radius:99px}
+.m-card{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:24px}
+.m-plain{font-size:16px;line-height:1.75;color:var(--t2);word-break:keep-all}
+.m-note{margin-top:12px;font-size:13.5px;line-height:1.6;color:var(--t3);word-break:keep-all}
+.m-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:16px}
+.m-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.m-rel-h{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.m-rel-t{display:inline-flex;align-items:center;gap:8px;font-size:17px;font-weight:800}
+.m-line{display:flex;flex-direction:column;gap:4px}
+.m-line+.m-line{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.m-line strong{font-size:17px;font-weight:800}
+.m-line-k{font-size:13px;font-weight:700;color:var(--t3)}
+.m-line-v{font-size:14.5px;color:var(--t2);word-break:keep-all}
+.m-fold>summary{display:flex;flex-wrap:nowrap;align-items:center;gap:12px;margin-bottom:0;padding:18px 22px;border:1.5px solid var(--line);border-radius:16px;cursor:pointer;list-style:none}
+.m-fold>summary::-webkit-details-marker{display:none}
+.m-fold>summary::after{content:"+";margin-left:auto;flex:none;font-size:20px;font-weight:600;color:var(--t3)}
+.m-fold[open]>summary::after{content:"−"}
+.m-fold[open]>summary{margin-bottom:16px}
+.m-sub{margin-top:16px}
+.m-sub>summary{font-size:14px;font-weight:700;color:var(--accent);cursor:pointer}
+.m-calc{display:flex;flex-direction:column;gap:8px;margin-top:12px;font-size:14px;line-height:1.7;color:var(--t2);word-break:keep-all}
+.m-calc ul{padding-left:18px}
+.m-code{margin-top:16px}
+.m-end .m-fold{margin-top:16px}
+.m-fb-body{display:flex;flex-direction:column;gap:0}
+.m-fb-body .name-input,.m-fb-body .paste-area{margin-top:16px}
+@media(max-width:820px){
+  .map-wrap{padding:44px 22px 80px}
+  .m-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .m-mapcol{padding:20px 8px 16px}
+  .m-card{padding:20px}
+  .m-sec{margin-top:48px}
+}
 
 /* ── loading ── */
 .loading{display:none;position:fixed;inset:0;background:var(--paper);z-index:99;flex-direction:column;align-items:center;justify-content:center;gap:16px}
@@ -450,49 +516,22 @@ footer{position:relative}
 
 <!-- ════════════════ IDENTITY MAP ════════════════ -->
 <section class="screen" id="map">
-  <div class="wrap map-screen">
-    <p class="eyebrow en">Identity Map</p>
-    <h1 style="font-size:clamp(26px,5.5vw,36px)" data-ko="당신의 정체성 구조" data-en="Your Identity Structure">당신의 정체성 구조</h1>
-    <p class="sub" data-ko="하나의 유형이 아니라, 관계마다 다르게 굴절되는 스펙트럼입니다." data-en="Not a single type, but a spectrum that refracts differently through each relationship.">하나의 유형이 아니라, 관계마다 다르게 굴절되는 스펙트럼입니다.</p>
-
-    <div id="fakpokMap" style="display:none;margin-top:24px"></div>
-    <div class="persona-grid" id="personaGrid"></div>
-
-    <div class="radar-wrap">
-      <svg id="radarMap" width="300" height="300" viewBox="-150 -150 300 300"></svg>
-      <div class="radar-legend" id="radarLegend"></div>
-    </div>
-
-    <p class="section-title">Persona Gap Index</p>
-    <p class="muted" data-ko="자기 인식과 타인 평균의 차이를 축별로 보여줍니다." data-en="Shows the gap between your self-perception and others' average, axis by axis.">자기 인식과 타인 평균의 차이를 축별로 보여줍니다.</p>
-    <div class="gap-index" id="gapIndex"></div>
-
-    <p class="section-title" data-ko="관계별 시선 — Blind Spot" data-en="Perspective by Relationship — Blind Spot">관계별 시선 — Blind Spot</p>
-    <div class="insight-block" id="blindSpot"></div>
-
-    <p class="section-title" data-ko="가면 지수 — Authenticity Map" data-en="Mask Index — Authenticity Map">가면 지수 — Authenticity Map</p>
-    <p class="muted" data-ko="친밀도와 인식 차이를 결합해 어느 관계에서 가장 당신답게 있는지 보여줍니다." data-en="Combines closeness with perception gaps to show which relationship you're most authentically yourself in.">친밀도와 인식 차이를 결합해 어느 관계에서 가장 당신답게 있는지 보여줍니다.</p>
-    <div id="maskIndex"></div>
-
-    <p class="section-title">Persona Shift</p>
-    <div class="insight-block" id="personaShift"></div>
-
-    <hr class="rule">
-    <div class="insight-block" style="background:transparent;border:1.5px solid var(--line)" data-ko-html='이들은 서로 다른 사람이 아닙니다. 모두 <strong>당신이라는 하나의 정체성</strong>이 각 관계 안에서 표현되는 방식입니다.' data-en-html='These aren&#39;t different people. They&#39;re all ways that <strong>one identity — you</strong> — is expressed within each relationship.'>이들은 서로 다른 사람이 아닙니다. 모두 <strong>당신이라는 하나의 정체성</strong>이 각 관계 안에서 표현되는 방식입니다.</div>
-    <div class="row" style="margin-top:28px">
-      <button class="ghost-sm" onclick="go('result')" data-ko="← 관점 더 추가하기" data-en="← Add more perspectives">← 관점 더 추가하기</button>
-    </div>
-
-    <div class="fb-inline-card" id="fbMapWrap">
-      <p class="eyebrow en" style="margin-bottom:10px">Feedback</p>
-      <h3 style="margin-bottom:6px" data-ko="한마디 남겨주세요" data-en="Leave a comment">한마디 남겨주세요</h3>
-      <p class="muted" style="margin-bottom:14px" data-ko="지도를 다 보셨나요? 솔직한 의견이 PRISM을 키웁니다" data-en="Finished exploring the map? Honest feedback helps PRISM grow">지도를 다 보셨나요? 솔직한 의견이 PRISM을 키웁니다</p>
-      <input type="text" class="name-input" id="fbMapAuthor" maxlength="20" placeholder="닉네임 (선택)" data-ko-ph="닉네임 (선택)" data-en-ph="Nickname (optional)">
-      <textarea class="paste-area" id="fbMapText" placeholder="자유롭게 남겨주세요 (최대 200자)" maxlength="200" style="min-height:88px" data-ko-ph="자유롭게 남겨주세요 (최대 200자)" data-en-ph="Write anything you like (max 200 characters)"></textarea>
-      <div class="row" style="margin-top:10px">
-        <button class="btn sm" onclick="submitFeedbackFrom('fbMapText','fbMapWrap')" data-ko="남기기" data-en="Submit">남기기</button>
+  <div class="map-wrap">
+    <p class="eyebrow en" id="mapEyebrow"></p>
+    <div class="m-type en" id="mapType"></div>
+    <p class="m-lead" id="mapLead"></p>
+    <div class="m-chips" id="mapChips" role="group"></div>
+    <div class="m-grid">
+      <div class="m-mapcol">
+        <svg id="radarMap" viewBox="-190 -165 380 330" role="img"></svg>
+        <div class="m-legend" id="mapLegend"></div>
+      </div>
+      <div class="m-side">
+        <div class="m-read" id="mapRead" aria-live="polite"></div>
+        <div class="m-bars" id="mapBars"></div>
       </div>
     </div>
+    <div id="mapSections"></div>
   </div>
 </section>
 
@@ -552,15 +591,15 @@ const SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJ
 ═══════════════════════════════════════════ */
 const AXES = ['EI','SN','TF','JP'];
 const RADAR_AXES=['E','S','T','J','I','N','F','P'];
-const REL_COLORS = {self:'#EEEEF4',friend:'#38BEFF',family:'#3DECA0',partner:'#FF8C5A',coworker:'#C084FC'};
+const REL_COLORS = {self:'#EEEEF4',friend:'#3DECA0',family:'#38BEFF',partner:'#C084FC',coworker:'#FF8C5A'};
 
 const I18N_DATA = { ko: {}, en: {} };
 
 I18N_DATA.ko.AXIS_INFO = {
   EI:{L:'E 외향',R:'I 내향',names:['외향','내향'],radarL:'외향',radarR:'내향'},
-  SN:{L:'S 현실',R:'N 직관',names:['현실','직관'],radarL:'현실',radarR:'직관'},
+  SN:{L:'S 감각',R:'N 직관',names:['감각','직관'],radarL:'감각',radarR:'직관'},
   TF:{L:'T 사고',R:'F 감정',names:['사고','감정'],radarL:'사고',radarR:'감정'},
-  JP:{L:'J 계획',R:'P 유연',names:['계획','유연'],radarL:'계획',radarR:'유연'},
+  JP:{L:'J 판단',R:'P 인식',names:['판단','인식'],radarL:'판단',radarR:'인식'},
 };
 I18N_DATA.en.AXIS_INFO = {
   EI:{L:'E Extravert',R:'I Introvert',names:['Extravert','Introvert'],radarL:'Extravert',radarR:'Introvert'},
@@ -582,7 +621,7 @@ I18N_DATA.en.REL_META = {
   partner:{icon:'💛',name:'Partner',hint:'Intimate relationship'},
   coworker:{icon:'💼',name:'Coworker',hint:'Work persona'},
 };
-I18N_DATA.ko.RADAR_LABELS = {E:'외향',S:'현실',T:'사고',J:'계획',I:'내향',N:'직관',F:'감정',P:'유연'};
+I18N_DATA.ko.RADAR_LABELS = {E:'외향',S:'감각',T:'사고',J:'판단',I:'내향',N:'직관',F:'감정',P:'인식'};
 I18N_DATA.en.RADAR_LABELS = {E:'Extro',S:'Sense',T:'Think',J:'Judge',I:'Intro',N:'Intuit',F:'Feel',P:'Perceive'};
 
 // Self: 16 questions (4 per axis)
@@ -785,24 +824,6 @@ STR.ko = {
   axisVerdictSelf:(strength,side)=>`<strong>${(strength+' '+side).trim()}</strong> 성향이에요.`,
   axisVerdictOthers:(side,other,agree)=>`나: <strong>${side}</strong> · 타인 평균: <strong>${other}</strong>${agree?' — 인식이 일치해요 ✓':' — 시선이 엇갈려요'}`,
   personaSelfLabel:'내가 보는 나',
-  personaCoreIdentity:'Core Identity',
-  personaRelLabel:(name)=>`${name}의 시선`,
-  personaRelSub:(n)=>`${n}명 응답`,
-  gapMeOther:(side,other,match)=>`나: <strong style="color:var(--ink)">${side}</strong> &nbsp;·&nbsp; 타인 평균: <strong style="color:var(--ink)">${other}</strong>${match?' &nbsp;<span style="color:#5a9a6f;font-weight:700">일치 ✓</span>':' &nbsp;<span style="color:#a06040;font-weight:700">간극 있음</span>'}`,
-  blindMatch:(axisLbl)=>`<li><span style="color:var(--t3)">${axisLbl}</span> — 인식이 <strong>일치</strong>해요</li>`,
-  blindDiff:(axisLbl,selfSide,relName,relSide,gapPct,color)=>`<li><span style="color:var(--t3)">${axisLbl}</span> — 나는 <strong>${selfSide}</strong>라 느끼지만, ${relName}는 <strong>${relSide}</strong>로 봐요 <span style="color:${color};font-weight:700">(gap ${gapPct}%)</span></li>`,
-  blindSummaryMatch:(icon,relName,relType)=>`${icon} <strong>${relName}</strong>가 보는 당신은 <strong class="en">${relType}</strong> — 자기 인식과 완전히 일치해요.`,
-  blindSummaryDiff:(icon,relName,relType,selfType)=>`${icon} <strong>${relName}</strong>가 보는 당신은 <strong class="en">${relType}</strong>. 자기 인식(${selfType})과 다른 모습이에요.`,
-  blindEmpty:'<p class="muted">관계별 응답이 쌓이면 여기에 상세 해석이 나타납니다.</p>',
-  shiftConsistent:'모든 관계에서 <strong>일관된 모습</strong>으로 비칩니다. 환경이 바뀌어도 핵심 자아가 흔들리지 않는 편이에요.',
-  shiftHeader:'관계마다 다른 페르소나가 나타납니다.<br><br>',
-  shiftFooter:'<br><br>이는 환경에 맞춰 적응하는 당신의 <strong>스펙트럼 폭</strong>을 보여줍니다.',
-  maskCloseness:(n)=>`친밀도 ${n}/5`,
-  maskEmpty:'<p class="muted" style="padding-top:4px">친밀도 정보가 포함된 응답이 쌓이면 가면 지수가 표시됩니다.</p>',
-  gapEmpty:'<p class="muted" style="padding:16px 0">타인의 응답 코드를 추가하면 Gap Index가 열립니다.</p>',
-  blindNoResp:'<p class="muted">타인의 응답 코드를 추가하면 관계별 상세 해석이 시작됩니다.</p>',
-  shiftEmpty:'<p class="muted">두 개 이상의 관계에서 관점을 수집하면 환경별 변화가 표시됩니다.</p>',
-  maskNoResp:'<p class="muted">타인의 응답이 쌓이면 가면 지수가 표시됩니다.</p>',
   loadingPrevSession:'이전 세션 불러오는 중...',
   thanksTitle:'고마워요!', thanksBody:'소중한 한마디가 잘 전달됐어요.', tryAgain:'다시 시도',
   loadingComments:'불러오는 중...', noComments:'아직 한마디가 없어요. 첫 번째로 남겨주세요!',
@@ -814,13 +835,6 @@ STR.ko = {
   fakpokAllDiff:(selfType,diffType)=>`당신은 스스로를 <strong>${selfType}</strong>라 생각하지만,<br>주변 모두는 당신을 <strong>${diffType}</strong>로 경험하고 있습니다.`,
   fakpokPartial:(selfSide,diffRels,otherSide,gapName)=>`본인 주장: <strong>${selfSide}형</strong>&nbsp;&nbsp;·&nbsp;&nbsp;${diffRels}가 겪은 나: <strong>${otherSide}형</strong><br><span style="font-size:15px;font-weight:600;color:var(--t3)">${gapName}</span>`,
   relJoiner:'·',
-  maskInfo:{
-    trueBlind:{label:'진짜 블라인드 스팟',color:'#C45050',desc:'가장 가까운 사람도 당신을 다르게 봐요. 무의식적 가면이 있을 수 있어요.'},
-    social:{label:'사회적 가면',color:'#9B7FC8',desc:'공적인 관계 앞에서 다른 모습을 보이고 있어요.'},
-    authentic:{label:'가장 당신다운 공간',color:'#5a9a6f',desc:'이 관계에서 가장 자신답게 있어요.'},
-    consistentFormal:{label:'공적 일관성',color:'#5a9a6f',desc:'공적인 관계에서도 자신답게 행동해요.'},
-    mid:{label:'중간',color:'var(--t3)',desc:'자기 인식과 어느 정도 차이가 있어요.'},
-  },
   confirmResetResponses:'수집된 관점을 모두 지울까요? 자가검사 결과는 유지됩니다.',
   confirmResetAll:'전체 초기화할까요? 자가검사 결과와 세션이 모두 사라집니다.',
   resetting:'초기화 중...',
@@ -844,24 +858,6 @@ STR.en = {
   axisVerdictSelf:(strength,side)=>`You lean <strong>${(strength+' '+side).trim()}</strong>.`,
   axisVerdictOthers:(side,other,agree)=>`Me: <strong>${side}</strong> · Others' average: <strong>${other}</strong>${agree?' — perceptions match ✓':' — perspectives differ'}`,
   personaSelfLabel:'How I see myself',
-  personaCoreIdentity:'Core Identity',
-  personaRelLabel:(name)=>`${name}'s view`,
-  personaRelSub:(n)=>`${n} response${n===1?'':'s'}`,
-  gapMeOther:(side,other,match)=>`Me: <strong style="color:var(--ink)">${side}</strong> &nbsp;·&nbsp; Others' average: <strong style="color:var(--ink)">${other}</strong>${match?' &nbsp;<span style="color:#5a9a6f;font-weight:700">Match ✓</span>':' &nbsp;<span style="color:#a06040;font-weight:700">Gap found</span>'}`,
-  blindMatch:(axisLbl)=>`<li><span style="color:var(--t3)">${axisLbl}</span> — perceptions <strong>match</strong></li>`,
-  blindDiff:(axisLbl,selfSide,relName,relSide,gapPct,color)=>`<li><span style="color:var(--t3)">${axisLbl}</span> — I feel <strong>${selfSide}</strong>, but ${relName} sees you as <strong>${relSide}</strong> <span style="color:${color};font-weight:700">(gap ${gapPct}%)</span></li>`,
-  blindSummaryMatch:(icon,relName,relType)=>`${icon} The you that <strong>${relName}</strong> sees is <strong class="en">${relType}</strong> — a perfect match with your self-perception.`,
-  blindSummaryDiff:(icon,relName,relType,selfType)=>`${icon} The you that <strong>${relName}</strong> sees is <strong class="en">${relType}</strong>. That differs from your self-perception (${selfType}).`,
-  blindEmpty:'<p class="muted">Once responses build up by relationship, detailed insights will appear here.</p>',
-  shiftConsistent:'You come across <strong>consistently</strong> across every relationship. Your core self doesn’t waver much, even as your environment changes.',
-  shiftHeader:'A different persona shows up in each relationship.<br><br>',
-  shiftFooter:'<br><br>This shows the <strong>breadth of your spectrum</strong> as you adapt to your environment.',
-  maskCloseness:(n)=>`Closeness ${n}/5`,
-  maskEmpty:'<p class="muted" style="padding-top:4px">Once responses with closeness info build up, the Mask Index will appear.</p>',
-  gapEmpty:'<p class="muted" style="padding:16px 0">Add someone else’s response code to unlock the Gap Index.</p>',
-  blindNoResp:'<p class="muted">Add someone else’s response code to start detailed insights by relationship.</p>',
-  shiftEmpty:'<p class="muted">Collect perspectives from two or more relationships to see how you shift across environments.</p>',
-  maskNoResp:'<p class="muted">Once others\' responses build up, the Mask Index will appear.</p>',
   loadingPrevSession:'Loading previous session...',
   thanksTitle:'Thank you!', thanksBody:'Your comment came through loud and clear.', tryAgain:'Try again',
   loadingComments:'Loading...', noComments:'No comments yet. Be the first to leave one!',
@@ -873,13 +869,6 @@ STR.en = {
   fakpokAllDiff:(selfType,diffType)=>`You think of yourself as <strong>${selfType}</strong>,<br>but everyone around you experiences you as <strong>${diffType}</strong>.`,
   fakpokPartial:(selfSide,diffRels,otherSide,gapName)=>`Your claim: <strong>${selfSide} type</strong>&nbsp;&nbsp;·&nbsp;&nbsp;The you that ${diffRels} experiences: <strong>${otherSide} type</strong><br><span style="font-size:15px;font-weight:600;color:var(--t3)">${gapName}</span>`,
   relJoiner:' & ',
-  maskInfo:{
-    trueBlind:{label:'A True Blind Spot',color:'#C45050',desc:'Even the people closest to you see you differently. You may have an unconscious mask.'},
-    social:{label:'Social Mask',color:'#9B7FC8',desc:'You show a different side of yourself in formal relationships.'},
-    authentic:{label:"Where You're Most Yourself",color:'#5a9a6f',desc:"You're most authentically yourself in this relationship."},
-    consistentFormal:{label:'Consistent Even Formally',color:'#5a9a6f',desc:'You act like yourself even in formal relationships.'},
-    mid:{label:'In Between',color:'var(--t3)',desc:"There's some gap from your self-perception."},
-  },
   confirmResetResponses:'Clear all collected perspectives? Your self-test results will be kept.',
   confirmResetAll:'Reset everything? Your self-test results and session will all be erased.',
   resetting:'Resetting...',
@@ -951,6 +940,7 @@ function go(id){
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
   $(id).classList.add('active');
   window.scrollTo({top:0});
+  if(id==='map')MV.sel=null;
   refreshScreenContent(id);
 }
 function showLoad(msg){$('loadingMsg').textContent=msg||T.saving;$('loading').classList.add('show')}
@@ -1195,11 +1185,11 @@ function renderSelfResult(){
 /* ═══════════════════════════════════════════
    ADD RESPONSE (STEP 2)
 ═══════════════════════════════════════════ */
-async function addResponse(){
-  const obj=decodeResp($('respInput').value);
-  if(!obj||!obj.s||!REL_META[obj.rel]){$('respErr').style.display='block';$('respErr').textContent=T.errCode;return}
-  if(S.responses.some(r=>r.ts===obj.ts)){$('respErr').style.display='block';$('respErr').textContent=T.errDup;return}
-  $('respErr').style.display='none';
+async function addResponse(inputId='respInput',errId='respErr'){
+  const obj=decodeResp($(inputId).value);
+  if(!obj||!obj.s||!REL_META[obj.rel]){$(errId).style.display='block';$(errId).textContent=T.errCode;return null}
+  if(S.responses.some(r=>r.ts===obj.ts)){$(errId).style.display='block';$(errId).textContent=T.errDup;return null}
+  $(errId).style.display='none';
   // push to Supabase if session exists
   if(S.sessionId){
     showLoad(T.savingPerspective);
@@ -1207,11 +1197,12 @@ async function addResponse(){
     hideLoad();
   }
   S.responses.push(obj);
-  $('respInput').value='';
+  $(inputId).value='';
   $('respCount').textContent=T.respCount(S.responses.length);
   $('toMapBtn').disabled=false;
   $('navMapBtn').style.display='inline';
   if(S.self) showFakpok('fakpokResult',S.self,S.responses);
+  return obj;
 }
 
 /* ═══════════════════════════════════════════
@@ -1313,7 +1304,7 @@ function axisHtml(axis,self,others){
 }
 
 /* ═══════════════════════════════════════════
-   IDENTITY MAP
+   IDENTITY MAP — data helpers
 ═══════════════════════════════════════════ */
 function avg(list){
   const s={EI:0,SN:0,TF:0,JP:0};
@@ -1321,114 +1312,423 @@ function avg(list){
   AXES.forEach(a=>s[a]=Math.round(s[a]/list.length));
   return s;
 }
-function renderMap(){
-  if(!S.self){go('home');return}
-  const groups={};
-  S.responses.forEach(r=>{(groups[r.rel]=groups[r.rel]||[]).push(r)});
+/* ═══════════════════════════════════════════
+   IDENTITY MAP (result page)
+═══════════════════════════════════════════ */
+const REL_ORDER=['friend','family','partner','coworker'];
+const SERIES_STYLE={
+  self:{color:'#EEEEF4',shape:'circle',dash:null},
+  friend:{color:REL_COLORS.friend,shape:'diamond',dash:'7 5'},
+  coworker:{color:REL_COLORS.coworker,shape:'triangle',dash:'0.1 5'},
+  family:{color:REL_COLORS.family,shape:'invtri',dash:'12 4 2 4'},
+  partner:{color:REL_COLORS.partner,shape:'hex',dash:'3 4'},
+  avg:{color:'#D6C88E',shape:'square',dash:'14 4 2 4'},
+};
+const DEMO_SCORES={EI:-20,SN:-30,TF:-50,JP:25};
+const INTIMACY_SHORT={
+  ko:['매우 공적임','아는 사이','보통','꽤 가까움','매우 가까움'],
+  en:['Very formal','Acquaintance','Moderate','Fairly close','Very close'],
+};
+const SHAPE_NAME={
+  ko:{circle:'원',diamond:'마름모',triangle:'삼각형',invtri:'역삼각형',hex:'육각형',square:'네모'},
+  en:{circle:'circle',diamond:'diamond',triangle:'triangle',invtri:'inverted triangle',hex:'hexagon',square:'square'},
+};
+const hasBatchim=w=>{const c=w.charCodeAt(w.length-1)-0xAC00;return c>=0&&c<11172&&c%28!==0};
+const jo=(w,a,b)=>w+(hasBatchim(w)?a:b);   // jo('친구','은','는') → 친구는
+const MV={a:'self',b:null,sel:null,demo:false};
+let MV_OPTS=[];
 
-  // persona grid
-  const entries=[['self',S.self,T.personaSelfLabel,T.personaCoreIdentity]];
-  Object.entries(groups).forEach(([rel,list])=>entries.push([rel,avg(list),T.personaRelLabel(REL_META[rel].name),T.personaRelSub(list.length)]));
+const MAP_T={
+ ko:{
+  me:'나', avgName:'전체 평균', example:'예시',
+  solo:'나만', withMe:n=>`나와 ${n}`, pair:(x,y)=>`${jo(x,'과','와')} ${y}`,
+  lead:(top,mids)=>!top?'네 축 모두 중간에 가까워요.':`${top} 쪽이 가장 뚜렷${mids?`하고, ${jo(mids,'은','는')} 중간에 가까워요.`:'해요.'}`,
+  pairNames:(x,y)=>`${jo(x,'과','와')} ${y}`,
+  subjOf:(who,shape)=>who==='me'?'내 원':`${who}의 ${shape}`,
+  readSolo:'막대를 눌러 한 축씩 자세히 볼 수 있어요. 응답이 쌓이면 다른 사람의 윤곽이 같은 맵에 겹쳐져요.',
+  readSoloWith:'위에서 비교 대상을 고르면 같은 맵에 윤곽이 겹쳐져요. 막대를 눌러 한 축씩 볼 수도 있어요.',
+  readPair:(x,y,same)=>`${jo(x,'과','와')} ${y}의 윤곽을 겹쳐 놓았어요. 네 축 중 ${same}개는 같은 쪽이에요. 막대를 눌러 축별로 확인해 보세요.`,
+  readDemo:'이 윤곽은 예시 응답이에요. 실제 인원수와 평균에는 포함되지 않아요.',
+  hint:'같은 막대를 다시 누르거나 Esc를 누르면 해제돼요.',
+  axSolo:(subj,letter,mid)=>mid?`${jo(subj,'은','는')} 이 축의 가운데 가까이에 있어요.`:`${letter} 쪽을 보세요. ${subj}${hasBatchim(subj)?'이':'가'} ${letter} 글자 쪽에 있어요.`,
+  axSame:'이 축에서는 같은 위치를 골랐어요.',
+  axDiff:(letter,subjB,refA)=>`${letter} 쪽을 보세요. ${subjB}${hasBatchim(subjB)?'이':'가'} ${refA}보다 ${letter} 글자에 더 가까워요.`,
+  sideOf:(label,side)=>`${label}: ${side} 쪽`,
+  secGap:'나와 전체 응답의 차이', basisOne:n=>`${n} 1명 기준`, basisN:n=>`타인 응답 ${n}명 평균`,
+  gapMax:'차이가 가장 큰 축', gapMin:'차이가 가장 작은 축',
+  gapDetail:(me,oth,pct)=>`내 응답은 ${me} 쪽, 타인 평균은 ${oth} 쪽 · 차이 ${pct}%`,
+  gapTie:pct=>`차이 ${pct}%`, gapAllZero:'네 축 모두 같은 위치예요.', gapAllEqual:pct=>`네 축의 차이가 모두 ${pct}%예요.`,
+  gapBtn:'내 응답과 전체 평균 겹쳐 보기',
+  secRel:'관계별로 본 나', relTitle:(n,c)=>`${n} ${c}명이 본 나`, relAvg:(n,c)=>`${n} ${c}명 평균`,
+  relSame:(n,c,sides)=>`${c>1?'평균으로 보면 ':''}${n}도 나를 ${sides} 쪽으로 봤어요.`,
+  relNone:(n,c)=>`${c>1?'평균으로 보면 ':''}${jo(n,'은','는')} 네 축 모두에서 나와 다른 쪽으로 봤어요.`,
+  relDiff:ax=>` 다르게 본 건 ${ax}이에요.`, relAllSame:' 네 축 모두 나와 같은 쪽이에요.',
+  relBtn:'나와 비교',
+  secMask:'친밀도와 관점 차이',
+  maskOne:(n,lab)=>`${n}${hasBatchim(n)?'이':'가'} 표시한 친밀도는 ‘${lab}’이에요.`,
+  maskMany:(n,k,avg)=>`${n} ${k}명이 표시한 친밀도는 평균 ${avg}점(5점 만점)이에요.`,
+  maskAx:ax=>` 내 응답과 가장 다르게 본 축은 ${ax}이에요.`, maskZero:' 네 축 모두 내 응답과 같은 위치예요.',
+  calcOpen:'계산 방법 보기',
+  calcDef:'친밀도는 응답자가 1(매우 공적)~5(매우 친밀) 중 직접 고른 값이에요. 평균 차이(%) = 네 축에서 “내 점수와 상대 점수의 차이”를 평균한 값 ÷ 2예요. 점수는 한쪽 끝이 −100, 다른 쪽 끝이 +100이에요.',
+  calcIn:(n,vals,avg)=>`${n} 친밀도 입력값: ${vals} → 평균 ${avg}`,
+  calcAx:(ax,me,oth,d)=>`${ax}: 나 ${me} / 상대 ${oth} → 차이 ${d}`,
+  calcGap:(sum,pct)=>`평균 차이 = (${sum}) ÷ 4 ÷ 2 = ${pct}%`,
+  secShift:'관계에 따라 다르게 보인 점',
+  shiftTitle:(x,y)=>`${jo(x,'과','와')} ${jo(y,'이','가')} 다르게 본 점`,
+  shiftAxis:ax=>`가장 크게 갈린 축은 ${ax}이에요.`,
+  shiftSent:(x,sx,y,sy)=>`${jo(x,'은','는')} 나를 ${sx} 쪽으로, ${jo(y,'은','는')} ${sy} 쪽으로 봤어요.`,
+  shiftSimilar:'두 시선이 네 축 모두 비슷한 쪽이에요.',
+  shiftNote:'같은 시점에 모은 응답이라, 성격이 달라졌다는 뜻이 아니라 보는 사람에 따라 다르게 읽혔다는 뜻이에요.',
+  shiftBtn:'두 시선 겹쳐 보기',
+  emptyTitle:'다른 사람은 나를 어떻게 볼까요?',
+  emptySub:'응답 코드를 추가하면 그 사람의 윤곽이 내 맵에 바로 겹쳐져요.',
+  addCode:'응답 코드 추가', demoOpen:'비교 예시 보기', demoClose:'예시 닫기', invite:'초대 링크 보내기 →',
+  codePh:'PRISM. 으로 시작하는 응답 코드를 붙여넣으세요', codeSubmit:'추가',
+  fbSum:'PRISM에 한마디', fbAsk:'결과에서 더 알고 싶은 점이 있나요?',
+  fbNick:'닉네임 (선택)', fbPh:'자유롭게 남겨주세요 (최대 200자)', fbSend:'남기기',
+  mapAria:'내 응답과 비교 대상을 겹쳐 보여주는 8각형 맵', chipsAria:'비교 대상',
+ },
+ en:{
+  me:'Me', avgName:'Overall average', example:'Example',
+  solo:'Me only', withMe:n=>`Me & ${n}`, pair:(x,y)=>`${x} & ${y}`,
+  lead:(top,mids)=>!top?'All four axes sit near the middle.':`${top} is your clearest lean${mids?`, and ${mids} sit near the middle.`:'.'}`,
+  pairNames:(x,y)=>`${x} and ${y}`,
+  subjOf:(who,shape)=>who==='me'?'my circle':`${who}’s ${shape}`,
+  readSolo:'Tap a bar to look at one axis at a time. As responses come in, other people’s outlines will overlay on this map.',
+  readSoloWith:'Pick someone above to overlay their outline on the map. You can also tap a bar to look at one axis.',
+  readPair:(x,y,same)=>`Overlaying the outlines of ${x} and ${y}. ${same} of 4 axes lean the same way. Tap a bar to check axis by axis.`,
+  readDemo:'This outline is an example response. It isn’t counted in real totals or averages.',
+  hint:'Tap the same bar again or press Esc to clear.',
+  axSolo:(subj,letter,mid)=>mid?`${subj[0].toUpperCase()+subj.slice(1)} sits near the center of this axis.`:`Look toward ${letter}. ${subj[0].toUpperCase()+subj.slice(1)} is on the ${letter} side.`,
+  axSame:'You picked the same position on this axis.',
+  axDiff:(letter,subjB,refA)=>`Look toward ${letter}. ${subjB[0].toUpperCase()+subjB.slice(1)} is closer to ${letter} than ${refA}.`,
+  sideOf:(label,side)=>`${label}: ${side} side`,
+  secGap:'Gap between you and all responses', basisOne:n=>`Based on 1 ${n}`, basisN:n=>`Average of ${n} responses`,
+  gapMax:'Biggest gap', gapMin:'Smallest gap',
+  gapDetail:(me,oth,pct)=>`You: ${me} · Others’ average: ${oth} · gap ${pct}%`,
+  gapTie:pct=>`gap ${pct}%`, gapAllZero:'All four axes are in the same position.', gapAllEqual:pct=>`All four axes differ by ${pct}%.`,
+  gapBtn:'Overlay me and the overall average',
+  secRel:'Seen by relationship', relTitle:(n,c)=>`Seen by ${c} ${n}${c>1?'s':''}`, relAvg:(n,c)=>`${c} ${n}s average`,
+  relSame:(n,c,sides)=>`${c>1?'On average, your':'Your'} ${n.toLowerCase()}${c>1?'s':''} saw you as ${sides}.`,
+  relNone:(n,c)=>`${c>1?'On average, your':'Your'} ${n.toLowerCase()}${c>1?'s':''} saw you on the other side on all four axes.`,
+  relDiff:ax=>` They saw it differently on ${ax}.`, relAllSame:' All four axes lean the same way as yours.',
+  relBtn:'Compare with me',
+  secMask:'Closeness and perspective gap',
+  maskOne:(n,lab)=>`Your ${n.toLowerCase()} marked closeness as “${lab}”.`,
+  maskMany:(n,k,avg)=>`${k} ${n.toLowerCase()}s marked closeness at an average of ${avg} out of 5.`,
+  maskAx:ax=>` The axis they saw most differently from you is ${ax}.`, maskZero:' All four axes are in the same position as yours.',
+  calcOpen:'How this is calculated',
+  calcDef:'Closeness is the value the respondent picked, from 1 (very formal) to 5 (very close). Average gap (%) = the mean of “my score − their score” over the four axes, ÷ 2. Scores run from −100 to +100.',
+  calcIn:(n,vals,avg)=>`${n} closeness inputs: ${vals} → average ${avg}`,
+  calcAx:(ax,me,oth,d)=>`${ax}: me ${me} / them ${oth} → gap ${d}`,
+  calcGap:(sum,pct)=>`Average gap = (${sum}) ÷ 4 ÷ 2 = ${pct}%`,
+  secShift:'Where relationships saw you differently',
+  shiftTitle:(x,y)=>`Where ${x} and ${y} saw you differently`,
+  shiftAxis:ax=>`The widest split is on ${ax}.`,
+  shiftSent:(x,sx,y,sy)=>`${x} saw you on the ${sx} side, while ${y} saw you on the ${sy} side.`,
+  shiftSimilar:'Both views lean the same way on all four axes.',
+  shiftNote:'These responses were collected at the same time, so this doesn’t mean your personality changed — it means different people read you differently.',
+  shiftBtn:'Overlay both views',
+  emptyTitle:'How would other people see you?',
+  emptySub:'Add a response code and their outline will overlay on your map right away.',
+  addCode:'Add response code', demoOpen:'See a comparison example', demoClose:'Close example', invite:'Send an invite link →',
+  codePh:'Paste the response code starting with PRISM.', codeSubmit:'Add',
+  fbSum:'A word for PRISM', fbAsk:'Is there anything more you’d like to know from your results?',
+  fbNick:'Nickname (optional)', fbPh:'Write anything you like (max 200 characters)', fbSend:'Submit',
+  mapAria:'Octagon map overlaying your answers and a comparison', chipsAria:'Comparison',
+ },
+};
+const MT=()=>MAP_T[LANG];
 
-  if(S.responses.length) showFakpok('fakpokMap',S.self,S.responses);
-  $('personaGrid').innerHTML=entries.map(([rel,sc,lbl,sub],i)=>{
-    const t=typeFrom(sc);
-    const nick=i===0?NICKNAMES[t]?.self:NICKNAMES[t]?.[rel];
-    return `<div class="persona-card${i===0?' highlight':''}">
-      <div><div class="p-label">${lbl}</div><div class="p-sub">${nick?'"'+nick+'"':sub}</div></div>
-      <div class="p-type en">${t}</div>
-    </div>`;
-  }).join('');
-
-  // radar — overlay all
-  const datasets=entries.map(([rel,sc,lbl])=>({
-    label:lbl,scores:sc,
-    color:rel==='self'?REL_COLORS.self:REL_COLORS[rel]||'#aaa',
-    dash:rel==='self'?null:'6,3'
-  }));
-  drawRadar('radarMap',datasets);
-  $('radarLegend').innerHTML=datasets.map(d=>`<div class="legend-item"><div class="legend-dot" style="background:${d.color}"></div>${d.label}</div>`).join('');
-
-  // ── Gap Index & 관계별 해석 ──
-  const othersAvg=S.responses.length?avg(S.responses):null;
-
-  if(othersAvg){
-    // overall gap bars
-    $('gapIndex').innerHTML=AXES.map(a=>{
-      const pct=Math.round(Math.abs(S.self[a]-othersAvg[a])/2);
-      const selfSide=AXIS_INFO[a].names[S.self[a]>=0?0:1];
-      const otherSide=AXIS_INFO[a].names[othersAvg[a]>=0?0:1];
-      const match=(S.self[a]>=0)===(othersAvg[a]>=0);
-      return `<div class="gap-row">
-        <span class="gap-label">${AXIS_INFO[a].names[0]}–${AXIS_INFO[a].names[1]}</span>
-        <div class="gap-bar-wrap"><div class="gap-bar-fill" style="width:${pct}%"></div></div>
-        <span class="gap-value en">${pct}%</span>
-      </div>
-      <p class="muted" style="padding:2px 0 14px;font-size:13.5px">${T.gapMeOther(selfSide,otherSide,match)}</p>`;
-    }).join('');
-
-    // detailed interpretation by relationship
-    const relInsights=Object.entries(groups).map(([rel,list])=>{
-      const rs=avg(list);
-      const meta=REL_META[rel];
-      const color=REL_COLORS[rel]||'#aaa';
-      const lines=AXES.map(a=>{
-        const gap=Math.abs(S.self[a]-rs[a]);
-        const selfSide=AXIS_INFO[a].names[S.self[a]>=0?0:1];
-        const relSide=AXIS_INFO[a].names[rs[a]>=0?0:1];
-        const axisLbl=AXIS_INFO[a].names[0]+'–'+AXIS_INFO[a].names[1];
-        if(gap<15) return T.blindMatch(axisLbl);
-        return T.blindDiff(axisLbl,selfSide,meta.name,relSide,Math.round(gap/2),color);
-      }).join('');
-      const relType=typeFrom(rs);
-      const selfType=typeFrom(S.self);
-      const summary=relType===selfType
-        ?T.blindSummaryMatch(meta.icon,meta.name,relType)
-        :T.blindSummaryDiff(meta.icon,meta.name,relType,selfType);
-      return `<div class="rel-insight-card" style="border-left:3px solid ${color}">
-        <p style="font-size:16px;margin-bottom:12px">${summary}</p>
-        <ul style="padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14.5px;color:var(--t2)">${lines}</ul>
-      </div>`;
-    }).join('');
-
-    $('blindSpot').innerHTML=relInsights||T.blindEmpty;
-
-    // Persona Shift
-    const relTypes=entries.slice(1);
-    const uniq=[...new Set(relTypes.map(e=>typeFrom(e[1])))];
-    $('personaShift').innerHTML=uniq.length<=1
-      ?T.shiftConsistent
-      :T.shiftHeader+relTypes.map(e=>{
-        const color=REL_COLORS[e[0]]||'#aaa';
-        return `<span style="display:inline-flex;align-items:center;gap:6px;margin:4px 8px 4px 0"><span style="width:10px;height:10px;border-radius:50%;background:${color};display:inline-block;flex-shrink:0"></span><strong>${REL_META[e[0]]?.name||e[2]}</strong> → <span class="en" style="font-weight:700">${typeFrom(e[1])}</span></span>`;
-      }).join('')+T.shiftFooter;
-
-    // mask index
-    const hasMask=S.responses.some(r=>r.intimacy);
-    if(hasMask){
-      $('maskIndex').innerHTML=Object.entries(groups).map(([rel,list])=>{
-        const rs=avg(list);const meta=REL_META[rel];
-        const iList=list.filter(r=>r.intimacy);
-        const avgInt=iList.length?iList.reduce((s,r)=>s+r.intimacy,0)/iList.length:3;
-        const gapPct=AXES.reduce((s,a)=>s+Math.abs(S.self[a]-rs[a]),0)/AXES.length/2;
-        const m=getMaskInfo(avgInt,gapPct);
-        return `<div class="mask-card" style="border-left:3px solid ${m.color}">
-          <span class="mask-label" style="background:${m.color}22;color:${m.color}">${m.label}</span>
-          <div style="font-size:15px;font-weight:700;margin-bottom:6px">${meta.icon} ${meta.name} <span style="font-family:Inter;font-weight:500;font-size:13px;color:var(--t3)">${T.maskCloseness(Math.round(avgInt*10)/10)}</span></div>
-          <div style="font-size:14.5px;color:var(--t2)">${m.desc}</div>
-        </div>`;
-      }).join('');
-    }else{
-      $('maskIndex').innerHTML=T.maskEmpty;
-    }
-
-  }else{
-    $('gapIndex').innerHTML=T.gapEmpty;
-    $('blindSpot').innerHTML=T.blindNoResp;
-    $('personaShift').innerHTML=T.shiftEmpty;
-    $('maskIndex').innerHTML=T.maskNoResp;
+/* ── shapes ── */
+function shapePts(shape,r){
+  switch(shape){
+    case 'diamond':return [[0,-r],[r,0],[0,r],[-r,0]];
+    case 'triangle':return [[0,-r],[r*.95,r*.8],[-r*.95,r*.8]];
+    case 'invtri':return [[0,r],[r*.95,-r*.8],[-r*.95,-r*.8]];
+    case 'square':return [[-r*.8,-r*.8],[r*.8,-r*.8],[r*.8,r*.8],[-r*.8,r*.8]];
+    case 'hex':return [0,1,2,3,4,5].map(i=>[Math.cos(i*Math.PI/3)*r,Math.sin(i*Math.PI/3)*r]);
   }
 }
+function markerSvg(shape,color,px=14){
+  const inner=shape==='circle'?`<circle r="6" fill="${color}"/>`
+    :`<polygon points="${shapePts(shape,7.5).map(p=>p.join(',')).join(' ')}" fill="${color}"/>`;
+  return `<svg viewBox="-8 -8 16 16" width="${px}" height="${px}" aria-hidden="true">${inner}</svg>`;
+}
+function lineSvg(color,dash){
+  return `<svg viewBox="0 0 28 8" width="28" height="8" aria-hidden="true"><line x1="2" y1="4" x2="26" y2="4" stroke="${color}" stroke-width="2.2" stroke-linecap="round"${dash?` stroke-dasharray="${dash}"`:''}/></svg>`;
+}
+
+/* ── data ── */
+function mapData(){
+  const t=MT(),groups={};
+  S.responses.forEach(r=>{(groups[r.rel]=groups[r.rel]||[]).push(r)});
+  const rels=REL_ORDER.filter(k=>groups[k]);
+  const N=S.responses.length,sn=SHAPE_NAME[LANG];
+  const ser={self:{key:'self',scores:S.self,n:1,name:t.me,label:t.me,subj:t.subjOf('me'),ref:t.subjOf('me'),st:SERIES_STYLE.self}};
+  rels.forEach(k=>{
+    const name=REL_META[k].name,n=groups[k].length,st=SERIES_STYLE[k];
+    ser[k]={key:k,scores:avg(groups[k]),n,name,label:n>1?t.relAvg(name,n):name,subj:t.subjOf(name,sn[st.shape]),st};
+  });
+  if(N>=2)ser.avg={key:'avg',scores:avg(S.responses),n:N,name:t.avgName,label:`${t.avgName} · ${LANG==='ko'?N+'명':N}`,subj:t.subjOf(t.avgName,sn.square),st:SERIES_STYLE.avg};
+  if(N===0&&MV.demo){
+    const name=REL_META.friend.name;
+    ser.demo={key:'demo',scores:DEMO_SCORES,n:0,name:`${t.example} ${name}`,label:`${t.example} · ${name}`,subj:t.subjOf(`${t.example} ${name}`,sn.diamond),st:SERIES_STYLE.friend,example:true};
+  }
+  Object.values(ser).forEach(s=>{s.ref=s.subj});
+  return {groups,rels,N,ser};
+}
+const sideName=(a,v)=>AXIS_INFO[a].names[v>=0?0:1];
+const axLabel=a=>AXIS_INFO[a].names[0]+'–'+AXIS_INFO[a].names[1];
+const joinAx=list=>list.join(', ');
+
+/* ── map drawing ── */
+function drawMap(list,sel){
+  const svg=$('radarMap'),NS='http://www.w3.org/2000/svg',R=120;
+  const el=(tag,at)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);svg.appendChild(e);return e};
+  svg.innerHTML='';
+  svg.setAttribute('aria-label',MT().mapAria);
+  const grid='rgba(255,255,255,.14)';
+  [0.25,0.5,0.75,1].forEach(r=>el('polygon',{points:RADAR_AXES.map((_,i)=>{const c=radarCoord(i,r,R);return c.x+','+c.y}).join(' '),fill:'none',stroke:grid,'stroke-width':1}));
+  RADAR_AXES.forEach((ax,i)=>{
+    const c=radarCoord(i,1,R);
+    el('line',{x1:0,y1:0,x2:c.x,y2:c.y,stroke:grid,'stroke-width':1});
+    const lc=radarCoord(i,1.24,R),on=sel&&i%4===AXES.indexOf(sel);
+    const tx=el('text',{x:lc.x,y:lc.y,'text-anchor':'middle','dominant-baseline':'middle','font-size':on?13:12,'font-weight':on?800:600,fill:on?'#A855F7':'#B8B8C8','font-family':'Pretendard Variable,Inter,sans-serif'});
+    tx.textContent=ax+' '+RADAR_LABELS[ax];
+  });
+  const ordered=[...list].sort((p,q)=>(p.key==='self')-(q.key==='self')); // me on top
+  ordered.forEach(s=>{
+    const {color,dash,shape}=s.st,rv=scoresToRadar(s.scores);
+    el('polygon',{points:RADAR_AXES.map((ax,i)=>{const c=radarCoord(i,Math.max(rv[ax],0.03),R);return c.x+','+c.y}).join(' '),fill:color,'fill-opacity':.07,stroke:color,'stroke-width':s.key==='self'?2.4:2,'stroke-linecap':'round','stroke-linejoin':'round',...(dash?{'stroke-dasharray':dash}:{})});
+    AXES.forEach((a,k)=>{
+      const v=s.scores[a],c=radarCoord(v>=0?k:k+4,Math.abs(v)/100,R),on=sel===a,dim=sel&&!on;
+      if(on)el('circle',{cx:c.x,cy:c.y,r:11,fill:'none',stroke:'#A855F7','stroke-width':2});
+      const op=dim?.3:1;
+      if(shape==='circle')el('circle',{cx:c.x,cy:c.y,r:5.5,fill:color,'fill-opacity':op});
+      else el('polygon',{points:shapePts(shape,7.5).map(p=>(p[0]+c.x)+','+(p[1]+c.y)).join(' '),fill:color,'fill-opacity':op});
+    });
+  });
+}
+
+/* ── view (head, chips, map, legend, read, bars) ── */
+function currentList(D){
+  const l=[D.ser[MV.a]];
+  if(MV.b&&D.ser[MV.b])l.push(D.ser[MV.b]);
+  if(D.ser.demo&&!MV.b)l.push(D.ser.demo);
+  return l.filter(Boolean);
+}
+function axisSentence(a,list){
+  const t=MT(),A=list[0],B=list[1],letter=x=>x;
+  if(!B){const v=A.scores[a];return t.axSolo(A.subj,v>=0?a[0]:a[1],Math.abs(v)<15)}
+  const d=B.scores[a]-A.scores[a];
+  if(Math.abs(d)<6)return t.axSame;
+  return t.axDiff(d>0?a[0]:a[1],B.subj,A.subj);
+}
+function renderMapView(){
+  const t=MT(),D=mapData();
+  // validate comparison state
+  if(!D.ser[MV.a])MV.a='self';
+  if(MV.b&&!D.ser[MV.b])MV.b=null;
+  if(MV.a!=='self'&&!MV.b)MV.a='self';
+  const list=currentList(D);
+
+  // head
+  const sc=S.self,abs=a=>Math.abs(sc[a]);
+  const top=AXES.reduce((m,a)=>abs(a)>abs(m)?a:m,AXES[0]);
+  const mids=AXES.filter(a=>a!==top&&abs(a)<15).map(a=>t.pairNames(...AXIS_INFO[a].names));
+  $('mapEyebrow').textContent=T.personaSelfLabel;
+  $('mapType').textContent=typeFrom(sc);
+  $('mapLead').textContent=t.lead(abs(top)<15?'':sideName(top,sc[top]),mids.join(', '));
+
+  // chips
+  MV_OPTS=[{a:'self',b:null,label:t.solo}];
+  D.rels.forEach(k=>MV_OPTS.push({a:'self',b:k,label:t.withMe(REL_META[k].name)}));
+  if(D.ser.avg)MV_OPTS.push({a:'self',b:'avg',label:t.withMe(t.avgName)});
+  for(let i=0;i<D.rels.length;i++)for(let j=i+1;j<D.rels.length;j++)
+    MV_OPTS.push({a:D.rels[i],b:D.rels[j],label:t.pair(REL_META[D.rels[i]].name,REL_META[D.rels[j]].name)});
+  $('mapChips').style.display=D.N?'flex':'none';
+  $('mapChips').setAttribute('aria-label',t.chipsAria);
+  $('mapChips').innerHTML=MV_OPTS.map((o,i)=>{
+    const on=o.a===MV.a&&(o.b||null)===(MV.b||null);
+    return `<button type="button" class="m-chip${on?' on':''}" aria-pressed="${on}" onclick="mvPick(${i})">${o.label}</button>`;
+  }).join('');
+
+  // map + legend
+  drawMap(list,MV.sel);
+  $('mapLegend').innerHTML=list.map(s=>`<span class="m-leg">${lineSvg(s.st.color,s.st.dash)}${markerSvg(s.st.shape,s.st.color,13)}<span>${s.label}</span></span>`).join('');
+
+  // read panel
+  let rd;
+  if(MV.sel){
+    const a=MV.sel,info=AXIS_INFO[a];
+    rd=`<p class="m-read-h">${info.L} · ${info.R}</p>`
+      +list.map(s=>`<p class="m-read-row">${markerSvg(s.st.shape,s.st.color,13)}<span>${t.sideOf(s.label,sideName(a,s.scores[a]))}</span></p>`).join('')
+      +`<p class="m-read-main">${axisSentence(a,list)}</p><p class="m-read-hint">${t.hint}</p>`;
+  }else if(list.length===1){
+    rd=`<p>${D.N?t.readSoloWith:t.readSolo}</p>`;
+  }else{
+    const [A,B]=list;
+    const same=AXES.filter(a=>(A.scores[a]>=0)===(B.scores[a]>=0)||Math.abs(A.scores[a]-B.scores[a])<15).length;
+    rd=`<p>${B.example?t.readDemo:t.readPair(A.label,B.label,same)}</p>`;
+  }
+  $('mapRead').innerHTML=rd;
+
+  // bars
+  $('mapBars').innerHTML=AXES.map(a=>{
+    const info=AXIS_INFO[a],on=MV.sel===a;
+    const pos=list.map(s=>50-s.scores[a]/2);
+    const overlap=pos.length>1&&Math.abs(pos[0]-pos[1])<4;
+    const mk=list.map((s,i)=>`<span class="m-mk" style="left:${pos[i]}%;${overlap?`top:${i?'80%':'20%'}`:''}">${markerSvg(s.st.shape,s.st.color,16)}</span>`).join('');
+    return `<button type="button" class="m-row${on?' sel':''}" aria-pressed="${on}" onclick="mvAxis('${a}')">
+      <span class="axis-labels"><span class="axis-lab">${info.L}</span><span class="axis-lab">${info.R}</span></span>
+      <span class="track">${mk}</span>
+    </button>`;
+  }).join('');
+}
+
+/* ── sections below the map ── */
+function secGap(D){
+  const t=MT(),g=D.ser.avg?D.ser.avg.scores:avg(S.responses);
+  const rows=AXES.map(a=>({a,d:Math.abs(S.self[a]-g[a])}));
+  const mx=Math.max(...rows.map(r=>r.d)),mn=Math.min(...rows.map(r=>r.d));
+  const basis=D.N===1?t.basisOne(REL_META[D.rels[0]].name):t.basisN(D.N);
+  const pct=d=>Math.round(d/2);
+  const line=(title,list)=>{
+    const names=list.map(r=>axLabel(r.a)).join(', ');
+    const detail=list.length===1?t.gapDetail(sideName(list[0].a,S.self[list[0].a]),sideName(list[0].a,g[list[0].a]),pct(list[0].d)):t.gapTie(pct(list[0].d));
+    return `<div class="m-line"><span class="m-line-k">${title}</span><strong>${names}</strong><span class="m-line-v">${detail}</span></div>`;
+  };
+  let body;
+  if(mx===0)body=`<p class="m-plain">${t.gapAllZero}</p>`;
+  else if(mx===mn)body=`<p class="m-plain">${t.gapAllEqual(pct(mx))}</p>`;
+  else body=line(t.gapMax,rows.filter(r=>r.d===mx))+line(t.gapMin,rows.filter(r=>r.d===mn));
+  const btn=D.N>=2?`<div class="m-actions"><button type="button" class="ghost-sm" onclick="mvCompare('self','avg')">${t.gapBtn}</button></div>`:'';
+  return `<section class="m-sec"><h2 class="m-h">${t.secGap}<span class="m-badge">${basis}</span></h2><div class="m-card">${body}${btn}</div></section>`;
+}
+function relFeature(D,k){
+  const t=MT(),rs=D.ser[k],name=REL_META[k].name,c=rs.n;
+  const same=[],diff=[];
+  AXES.forEach(a=>{
+    const d=Math.abs(S.self[a]-rs.scores[a]);
+    if((S.self[a]>=0)!==(rs.scores[a]>=0)&&d>=15)diff.push(a);else same.push(a);
+  });
+  const sides=same.map(a=>sideName(a,rs.scores[a])).join(LANG==='ko'?'·':', ');
+  let s=same.length?t.relSame(name,c,sides):t.relNone(name,c);
+  if(same.length&&diff.length)s+=t.relDiff(joinAx(diff.map(axLabel)));
+  else if(same.length===4)s+=t.relAllSame;
+  return s;
+}
+function secRel(D){
+  const t=MT();
+  const cards=D.rels.map(k=>{
+    const rs=D.ser[k],name=REL_META[k].name;
+    return `<div class="m-card m-rel" style="--c:${rs.st.color}">
+      <div class="m-rel-h"><span class="m-rel-t">${markerSvg(rs.st.shape,rs.st.color,14)}${t.relTitle(name,rs.n)}</span>${rs.n>1?`<span class="m-badge">${t.relAvg(name,rs.n)}</span>`:''}</div>
+      <p class="m-plain">${relFeature(D,k)}</p>
+      <div class="m-actions"><button type="button" class="ghost-sm" onclick="mvCompare('self','${k}')">${t.relBtn}</button></div>
+    </div>`;
+  }).join('');
+  return `<section class="m-sec"><h2 class="m-h">${t.secRel}</h2><div class="m-grid2">${cards}</div></section>`;
+}
+function secMask(D){
+  const t=MT(),short=INTIMACY_SHORT[LANG];
+  const rels=D.rels.filter(k=>D.groups[k].some(r=>r.intimacy));
+  if(!rels.length)return '';
+  const cards=rels.map(k=>{
+    const name=REL_META[k].name,list=D.groups[k].filter(r=>r.intimacy),vals=list.map(r=>r.intimacy);
+    const mean=vals.reduce((s,v)=>s+v,0)/vals.length,meanTxt=(Math.round(mean*10)/10).toString();
+    const rs=D.ser[k].scores;
+    const diffs=AXES.map(a=>({a,d:Math.abs(S.self[a]-rs[a])}));
+    const mx=Math.max(...diffs.map(r=>r.d));
+    let s=vals.length===1?t.maskOne(name,short[vals[0]-1]):t.maskMany(name,vals.length,meanTxt);
+    s+=mx===0?t.maskZero:t.maskAx(joinAx(diffs.filter(r=>r.d===mx).map(r=>axLabel(r.a))));
+    const sumTxt=diffs.map(r=>r.d).join(' + '),gp=Math.round(diffs.reduce((x,r)=>x+r.d,0)/4/2);
+    const calc=`<details class="m-sub"><summary>${t.calcOpen}</summary><div class="m-calc">
+      <p>${t.calcDef}</p>
+      <p>${t.calcIn(name,vals.join(', '),meanTxt)}</p>
+      <ul>${diffs.map(r=>`<li>${t.calcAx(axLabel(r.a),sideName(r.a,S.self[r.a])+' '+Math.abs(S.self[r.a]),sideName(r.a,rs[r.a])+' '+Math.abs(rs[r.a]),r.d)}</li>`).join('')}</ul>
+      <p>${t.calcGap(sumTxt,gp)}</p></div></details>`;
+    return `<div class="m-card"><p class="m-plain">${s}</p>${calc}</div>`;
+  }).join('');
+  return `<section class="m-sec"><details class="m-fold"><summary class="m-h">${t.secMask}</summary><div class="m-grid2">${cards}</div></details></section>`;
+}
+function secShift(D){
+  if(D.rels.length<2)return '';
+  const t=MT();let best=null;
+  for(let i=0;i<D.rels.length;i++)for(let j=i+1;j<D.rels.length;j++)AXES.forEach(a=>{
+    const d=Math.abs(D.ser[D.rels[i]].scores[a]-D.ser[D.rels[j]].scores[a]);
+    if(!best||d>best.d)best={i:D.rels[i],j:D.rels[j],a,d};
+  });
+  const X=D.ser[best.i],Y=D.ser[best.j];
+  const diffSide=(X.scores[best.a]>=0)!==(Y.scores[best.a]>=0)&&best.d>=15;
+  const body=diffSide
+    ?`<p class="m-plain">${t.shiftAxis(axLabel(best.a))} ${t.shiftSent(X.label,sideName(best.a,X.scores[best.a]),Y.label,sideName(best.a,Y.scores[best.a]))}</p>`
+    :`<p class="m-plain">${t.shiftSimilar}</p>`;
+  return `<section class="m-sec"><h2 class="m-h">${t.secShift}</h2><div class="m-card">
+    <h3 class="m-h3">${t.shiftTitle(X.name,Y.name)}</h3>${body}<p class="m-note">${t.shiftNote}</p>
+    <div class="m-actions"><button type="button" class="ghost-sm" onclick="mvCompare('${best.i}','${best.j}')">${t.shiftBtn}</button></div></div></section>`;
+}
+function codePanel(){
+  const t=MT();
+  return `<div class="m-code" id="mapCodePanel" hidden>
+    <textarea class="paste-area" id="mapCodeInput" placeholder="${t.codePh}"></textarea>
+    <p class="err-msg" id="mapCodeErr"></p>
+    <div class="row"><button type="button" class="btn sm" onclick="mapAddCode()">${t.codeSubmit}</button></div></div>`;
+}
+function secEmpty(){
+  const t=MT();
+  return `<section class="m-sec"><div class="m-card m-empty">
+    <h2 class="m-h2">${t.emptyTitle}</h2><p class="m-plain">${t.emptySub}</p>
+    <div class="m-actions">
+      <button type="button" class="btn sm" onclick="mvToggleCode()">${t.addCode}</button>
+      <button type="button" class="ghost-sm" onclick="mvToggleDemo()">${MV.demo?t.demoClose:t.demoOpen}</button>
+      <button type="button" class="bar-btn" onclick="go('result')">${t.invite}</button>
+    </div>${codePanel()}</div></section>`;
+}
+function secEnd(){
+  const t=MT();
+  return `<section class="m-sec m-end">
+    <div class="m-actions"><button type="button" class="ghost-sm" onclick="mvToggleCode()">${t.addCode}</button></div>${codePanel()}
+    <details class="m-fold m-fb"><summary class="m-h3">${t.fbSum}</summary>
+      <div class="m-fb-body" id="fbMapWrap"><p class="m-plain">${t.fbAsk}</p>
+        <input type="text" class="name-input" id="fbMapAuthor" maxlength="20" placeholder="${t.fbNick}">
+        <textarea class="paste-area" id="fbMapText" maxlength="200" placeholder="${t.fbPh}"></textarea>
+        <div class="row"><button type="button" class="btn sm" onclick="submitFeedbackFrom('fbMapText','fbMapWrap')">${t.fbSend}</button></div>
+      </div></details></section>`;
+}
+function renderMapSections(){
+  const D=mapData();
+  $('mapSections').innerHTML=D.N
+    ?secGap(D)+secRel(D)+secMask(D)+secShift(D)+secEnd()
+    :secEmpty();
+}
+function renderMap(){
+  if(!S.self){go('home');return}
+  renderMapView();
+  renderMapSections();
+}
+
+/* ── interactions ── */
+function mvScrollTop(){const e=$('mapChips').style.display==='none'?$('mapType'):$('mapChips');e.scrollIntoView({behavior:'smooth',block:'start'})}
+function mvPick(i){const o=MV_OPTS[i];if(!o)return;MV.a=o.a;MV.b=o.b;MV.sel=null;renderMapView()}
+function mvAxis(a){MV.sel=MV.sel===a?null:a;renderMapView()}
+function mvCompare(a,b){MV.a=a;MV.b=b;MV.sel=null;renderMapView();mvScrollTop()}
+function mvToggleDemo(){MV.demo=!MV.demo;MV.sel=null;renderMap();if(MV.demo)mvScrollTop()}
+function mvToggleCode(){
+  const p=$('mapCodePanel');if(!p)return;
+  p.hidden=!p.hidden;
+  if(!p.hidden)$('mapCodeInput').focus();
+}
+async function mapAddCode(){
+  const obj=await addResponse('mapCodeInput','mapCodeErr');
+  if(!obj)return;
+  MV.demo=false;MV.a='self';MV.b=obj.rel;MV.sel=null;
+  renderMap();mvScrollTop();
+}
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&MV.sel&&$('map').classList.contains('active')){MV.sel=null;renderMapView()}
+});
 
 /* ═══════════════════════════════════════════
    DEEP LINK — invitee arriving via ?s=sessionId
@@ -1569,15 +1869,6 @@ function showFakpok(elId, selfScores, responses){
   if(!txt)return;
   $(elId).innerHTML=`<div class="fakpok-box"><p class="fakpok-text">${txt}</p></div>`;
   $(elId).style.display='block';
-}
-function getMaskInfo(avgInt,gapPct){
-  const isClose=avgInt>=4,isFormal=avgInt<=2,isLarge=gapPct>30,isSmall=gapPct<15;
-  const M=T.maskInfo;
-  if(isClose&&isLarge)return M.trueBlind;
-  if(isFormal&&isLarge)return M.social;
-  if(isClose&&isSmall)return M.authentic;
-  if(isFormal&&isSmall)return M.consistentFormal;
-  return M.mid;
 }
 async function resetResponses(){
   if(!confirm(T.confirmResetResponses))return;
